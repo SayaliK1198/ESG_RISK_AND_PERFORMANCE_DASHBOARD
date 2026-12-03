@@ -60,6 +60,8 @@ It helps users understand ESG risk distribution, identify companies with higher 
 
 ## Dashboard Preview
 
+## Dashboard Preview
+
 ![ESG Risk & Performance Dashboard](Screenshots/ESG_Dashboard_Preview.png)
 
 ## Project Files
