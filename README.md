@@ -75,6 +75,5 @@ It helps users understand ESG risk distribution, identify companies with higher 
 3. Explore the dashboard using the available filters and visualizations.
 
 ## Author
-
-Created as a Data Analytics portfolio project.
+Sayali Karmarkar
 
